@@ -1,0 +1,10 @@
+name: ara3529
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Composition & Framing Practice Coach — plans a gentle practice routine for composition frames: sessions, frames, review time and a 4-week goal (ARA 3529, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3529:
+    main: src/main.cr
